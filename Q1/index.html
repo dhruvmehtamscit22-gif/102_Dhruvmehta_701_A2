@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Q1 - React CDN Components</title>
+
+    <!-- React CDN -->
+    <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+
+    <!-- ReactDOM CDN -->
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+
+    <!-- Babel CDN -->
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            text-align: center;
+        }
+
+        .box {
+            background-color: white;
+            width: 400px;
+            margin: 30px auto;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+        }
+
+        h1 {
+            color: darkblue;
+        }
+
+        h2 {
+            color: green;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- React will display components here -->
+    <div id="root"></div>
+
+    <script type="text/babel">
+
+        // Component 1
+        function StudentComponent() {
+            return (
+                <div className="box">
+                    <h2>Student Component</h2>
+
+                    <p><b>Name:</b> Vatsal</p>
+                    <p><b>Course:</b> BSc IT</p>
+                    <p><b>Semester:</b> 6</p>
+                </div>
+            );
+        }
+
+
+        // Component 2
+        function CollegeComponent() {
+            return (
+                <div className="box">
+                    <h2>College Component</h2>
+
+                    <p><b>College:</b> VNSGU</p>
+                    <p><b>Department:</b> Information Technology</p>
+                    <p><b>Subject:</b> React JS</p>
+                </div>
+            );
+        }
+
+
+        // Main App Component
+        function App() {
+            return (
+                <div>
+
+                    <h1>Q.1 - React CDN Components</h1>
+
+                    <StudentComponent />
+
+                    <CollegeComponent />
+
+                </div>
+            );
+        }
+
+
+        // Create React root
+        const root = ReactDOM.createRoot(
+            document.getElementById("root")
+        );
+
+        // Display App
+        root.render(<App />);
+
+    </script>
+
+</body>
+</html>
